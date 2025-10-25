@@ -2,8 +2,6 @@
 
 Remove unused CSS rules from stylesheets using pure PHP.
 
-**⚠️ Always backup your CSS files before use!**
-
 ## Installation
 
 ```bash
@@ -137,3 +135,4 @@ PHP 8.0+
 MIT - [LICENSE.md](LICENSE.md)
 
 **GLOBUS.studio** - https://globus.studio
+© 2020-2025 GLOBUS.studio. All rights reserved.
