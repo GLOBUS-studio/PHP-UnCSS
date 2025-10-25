@@ -1,0 +1,31 @@
+{
+    "name": "globusstudio/phpuncss",
+    "description": "Remove unused CSS rules from stylesheets using PHP",
+    "keywords": [
+        "css",
+        "optimization",
+        "unused-css",
+        "phpuncss"
+    ],
+    "homepage": "https://github.com/globusstudio/phpuncss",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "GLOBUS.studio",
+            "homepage": "https://globus.studio"
+        }
+    ],
+    "require": {
+        "php": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GLOBUSstudio\\PHPuncss\\": "src"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
