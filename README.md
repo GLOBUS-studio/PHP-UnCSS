@@ -1,5 +1,8 @@
 # PHPuncss
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PHP](https://img.shields.io/badge/PHP-%3E%3D8.0-777BB4.svg)](https://www.php.net/)
+
 Remove unused CSS rules from stylesheets using pure PHP.
 
 ## Installation
